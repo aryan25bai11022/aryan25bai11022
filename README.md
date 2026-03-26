@@ -1,7 +1,7 @@
 # Hi, I'm Aryan Raj 👋
 
 ### Student Profile
-- **Branch:** Computer Science and Engineering (AIML)
+- **Branch:** Computer Science and Engineering (AI&ML)
 - **Year:** 1st Year
 
 ### My Goal
