@@ -11,6 +11,7 @@
 * **Python** 
 * **Git & GitHub**
 * **Logic & Math for AI and ML**
+* **Neural Network**
 
 ### Let's Connect:
 - **GitHub:** https://github.com/aryan25bai11022
